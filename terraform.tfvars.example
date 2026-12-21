@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars, which git ignores, and fill in.
+
+tessl_factory_issuer = "https://api.tessl.io/oidc/<organisation id>"
+
+# GitHub account ID (gh api users/<login> --jq .id) to who it is.
+position_keeper_ci_pr_actors = {
+  "<account id>" = "<login, and why they may fetch secrets from pull requests>"
+}

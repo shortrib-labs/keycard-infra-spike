@@ -1,0 +1,10 @@
+[org]
+id = "blc47mnxg03z13il90absmxik3"
+
+[zone]
+id = "hrlw48pl49z9x55u3a2kremvhe"
+
+# The Terraform GitHub provider reads GITHUB_TOKEN, not GH_TOKEN.
+[[credentials.default]]
+env_var = "GITHUB_TOKEN"
+resource = "https://api.github.com"

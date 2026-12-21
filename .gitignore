@@ -1,0 +1,62 @@
+# Terraform
+# .terraform.lock.hcl is deliberately not ignored: commit it.
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+*.tfplan
+tfplan
+plan.out
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variable files often hold secrets. Commit examples instead.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Environment files. .envrc is tracked, so keep secrets out of it.
+.env
+.env.*
+!.env.example
+.envrc.local
+.direnv/
+
+# Plaintext secrets. Encrypted *.sops.* files are tracked.
+secrets.yaml
+secrets.yml
+secrets.json
+secrets.env
+*.dec
+*.dec.*
+*.decrypted
+*.decrypted.*
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.agekey
+age.key
+keys.txt
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
